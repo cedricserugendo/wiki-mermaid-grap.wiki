@@ -1,4 +1,4 @@
-
+ced
 <p>This text needs to <del>strikethrough</del> <ins>since it is redundant</ins>!</p>
 <p><tt>This text is teletype text.</tt></p>
 <font color="blue">Colored text</font>
